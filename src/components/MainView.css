@@ -1,0 +1,225 @@
+.main-view {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 24px 24px;
+}
+
+.main-view::-webkit-scrollbar {
+  width: 12px;
+}
+
+.main-view::-webkit-scrollbar-thumb {
+  background: hsla(0,0%,100%,.3);
+}
+
+.main-view:hover::-webkit-scrollbar-thumb {
+  background: hsla(0,0%,100%,.5);
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.greeting {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-highlight);
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.recent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 12px;
+}
+
+.recent-card {
+  display: flex;
+  align-items: center;
+  background-color: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: background-color 0.3s;
+  cursor: pointer;
+  position: relative;
+}
+
+.recent-card:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
+.recent-img {
+  width: 80px;
+  height: 80px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.5);
+}
+
+.liked-songs { background: linear-gradient(135deg, #450af5, #c4efd9); }
+.mix-1 { background: linear-gradient(135deg, #ff9a9e, #fecfef); }
+.discover { background: linear-gradient(135deg, #a18cd1, #fbc2eb); }
+.chill { background: linear-gradient(135deg, #84fab0, #8fd3f4); }
+.radar { background: linear-gradient(135deg, #fccb90, #d57eeb); }
+.hits { background: linear-gradient(135deg, #e0c3fc, #8ec5fc); }
+.mix-2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.mix-3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.mix-4 { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+.mix-5 { background: linear-gradient(135deg, #fa709a, #fee140); }
+
+.recent-title {
+  color: var(--text-highlight);
+  font-weight: 700;
+  padding: 0 16px;
+  flex: 1;
+}
+
+.play-btn-small {
+  position: absolute;
+  right: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--essential-bright-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  box-shadow: 0 8px 8px rgba(0,0,0,.3);
+  transition: all 0.3s ease;
+  transform: translateY(8px);
+}
+
+.recent-card:hover .play-btn-small {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.play-btn-small:hover {
+  transform: scale(1.04) translateY(0);
+  background-color: #3be477;
+}
+
+.shelf {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.shelf-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.shelf-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-highlight);
+}
+
+.shelf-header h2:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.shelf-header a {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-subdued);
+}
+
+.shelf-header a:hover {
+  text-decoration: underline;
+}
+
+.shelf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 24px;
+}
+
+.shelf-card {
+  background-color: #181818;
+  padding: 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.shelf-card:hover {
+  background-color: #282828;
+}
+
+.card-img-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 100%;
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.5);
+}
+
+.card-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.play-btn {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--essential-bright-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  box-shadow: 0 8px 8px rgba(0,0,0,.3);
+  transition: all 0.3s ease;
+  transform: translateY(8px);
+}
+
+.shelf-card:hover .play-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.play-btn:hover {
+  transform: scale(1.04) translateY(0);
+  background-color: #3be477;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-title {
+  color: var(--text-highlight);
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-desc {
+  color: var(--text-subdued);
+  font-size: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

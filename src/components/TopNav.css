@@ -1,0 +1,149 @@
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: transparent;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 64px;
+}
+
+.nav-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-btn {
+  background-color: rgba(0,0,0,0.7);
+  color: var(--text-highlight);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-btn.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.premium-btn {
+  background-color: var(--text-highlight);
+  color: var(--bg-base);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 500px;
+  transition: transform 0.1s;
+}
+
+.premium-btn:hover {
+  transform: scale(1.04);
+}
+
+.install-btn {
+  background-color: rgba(0,0,0,0.7);
+  color: var(--text-highlight);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 500px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.1s;
+}
+
+.install-btn:hover {
+  transform: scale(1.04);
+}
+
+.icon-btn-nav {
+  background-color: rgba(0,0,0,0.7);
+  color: var(--text-highlight);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.1s;
+}
+
+.icon-btn-nav:hover {
+  transform: scale(1.04);
+}
+
+.profile-btn {
+  background-color: rgba(0,0,0,0.7);
+  color: var(--text-highlight);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.1s;
+}
+
+.profile-btn:hover {
+  transform: scale(1.04);
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-elevated-highlight);
+  border-radius: 500px;
+  padding: 0 12px;
+  margin-left: 8px;
+  width: 350px;
+  border: 1px solid transparent;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.search-container:hover {
+  background-color: var(--bg-elevated-press);
+  border-color: rgba(255,255,255,0.2);
+}
+
+.search-container:focus-within {
+  background-color: var(--bg-elevated-press);
+  border-color: var(--text-highlight);
+}
+
+.search-icon {
+  color: var(--text-subdued);
+}
+
+.search-container:focus-within .search-icon {
+  color: var(--text-highlight);
+}
+
+.search-input {
+  background: transparent;
+  border: none;
+  color: var(--text-highlight);
+  padding: 12px;
+  width: 100%;
+  font-size: 14px;
+}
+
+.search-input:focus {
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: var(--text-subdued);
+  font-weight: 500;
+}

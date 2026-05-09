@@ -1,0 +1,28 @@
+.dashboard-layout {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-base);
+  color: var(--text-base);
+  overflow: hidden;
+}
+
+.dashboard-main {
+  display: flex;
+  height: calc(100vh - 90px); /* 90px for player */
+  overflow: hidden;
+  padding: 8px;
+  gap: 8px;
+}
+
+.dashboard-content-wrapper {
+  flex: 1;
+  background-color: var(--bg-elevated-base);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(180deg, rgba(30,30,30,1) 0%, rgba(18,18,18,1) 100%);
+}
